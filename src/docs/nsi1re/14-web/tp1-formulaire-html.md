@@ -37,6 +37,7 @@ Pour l'acquisition des données, nous faisons le choix de développer un formula
     | Nom                    | `#!html <input>`  | `text`          | `nom`            |
     | Prénom                 | `#!html <input>`  | `text`          | `prenom`         |
     | Année scolaire         | `#!html <input>`  | `text`          | `annee_scolaire` |
+    | Mot de passe           | `#!html <input>`  | `password`      | `mot_de_passe`   |
     | Classe                 | `#!html <select>` | -               | `classe`         |
     | Autres options suivies | `#!html <input>`  | `checkbox`      | `options`        |
     | Poursuite en terminale | `#!html <input>`  | `radio`         | `poursuite`      |
@@ -118,6 +119,7 @@ Tous les exemples de ces travaux pratiques sont interactifs, n'hésitez pas à l
     1. Créez le champ de saisie du **nom**
     2. Créez le champ de saisie du **prénom**
     3. Créez le champ de saisie de **l'année scolaire**
+    4. Créez le champ de saisie du **mot de passe**
 
     **:material-alert: Attention**, pensez à bien renseigner l'attribut `name` de chaque balise `#!html <input>` en respectant les spécifications données en introduction.
 
