@@ -209,7 +209,7 @@ Il est possible de spécifier une URL à laquelle transmettre les données du fo
 Nous souhaiterions les transmettre à l'URL suivante :
 
 ```
-https://europe-west1-mulot-nsi.cloudfunctions.net/handle-get
+https://www.mulot-nsi.fr/api/handle-get
 ```
 
 !!! note "Instructions"
@@ -230,7 +230,7 @@ Il existe une autre méthode de transmission des données du formulaire.
 
     1. Modifier la balise ouvrante du formulaire comme suit **(attention l'URL de l'action change)** :
     ```html
-    <form method="POST" action="https://europe-west1-mulot-nsi.cloudfunctions.net/handle-post">
+    <form method="POST" action="https://www.mulot-nsi.fr/api/handle-post">
     ```
     2. Saisir des données et envoyer le formulaire. Qu'observez-vous ?
     3. Où sont les données selon vous ? Essayer de les retrouver en activant le **mode développeur** du navigateur et en consultant les échanges réseau.
