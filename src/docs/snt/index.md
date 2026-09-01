@@ -1,13 +1,5 @@
 # Sciences numériques et technologie
 
-## Tutoriels
-
-- [L'ordinateur](tutoriels/ordinateur.md)
-- [L'environnement windows](tutoriels/windows.md)
-- [Saisir du texte](tutoriels/saisie-de-texte.md)
-- [L'Environnement Numérique de Travail (ENT)](tutoriels/ent.md)
-- [Le langage Python](tutoriels/python.md)
-
 ## Chapitre 1 - Internet
 
 - [TP1 - Naissance d'Internet](01-internet/tp1-naissance-internet.md)
@@ -40,3 +32,11 @@
 ## Chapitre 6 - La cartographie
 
 - [TP1 - Cartes numériques](06-cartographie/tp1-cartes-numeriques.md)
+
+## Tutoriels
+
+- [L'ordinateur](tutoriels/ordinateur.md)
+- [L'environnement windows](tutoriels/windows.md)
+- [Saisir du texte](tutoriels/saisie-de-texte.md)
+- [L'Environnement Numérique de Travail (ENT)](tutoriels/ent.md)
+- [Le langage Python](tutoriels/python.md)

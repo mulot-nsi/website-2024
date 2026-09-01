@@ -1,6 +1,6 @@
 # Informations générales
 site_name: Mulot NSI
-site_url: https://www.mulot-nsi.fr
+site_url: https://www.mulot.prof
 site_author: Yannick Mulot
 
 # Arborescence de navigation
@@ -8,12 +8,6 @@ nav:
   - Accueil: index.md
   - SNT:
       - snt/index.md
-      - Tutoriels:
-          - Ordinateur: snt/tutoriels/ordinateur.md
-          - Windows: snt/tutoriels/windows.md
-          - Saisie de texte: snt/tutoriels/saisie-de-texte.md
-          - ENT: snt/tutoriels/ent.md
-          - Python: snt/tutoriels/python.md
       - Internet:
           - snt/01-internet/index.md
           - TP1 - Naissance d'Internet: snt/01-internet/tp1-naissance-internet.md
@@ -54,6 +48,13 @@ nav:
           - TP2 - Retouche d'une image: snt/05-photographie-numerique/tp-retouche-image.md
       - Cartographie:
           - TP1 - Cartes numériques: snt/06-cartographie/tp1-cartes-numeriques.md
+      - Tutoriels:
+          - Ordinateur: snt/tutoriels/ordinateur.md
+          - Windows: snt/tutoriels/windows.md
+          - Saisie de texte: snt/tutoriels/saisie-de-texte.md
+          - ENT: snt/tutoriels/ent.md
+          - Python: snt/tutoriels/python.md
+
   - NSI 1RE:
       - nsi1re/index.md
       - Chapitre 1 - Langages du Web:
